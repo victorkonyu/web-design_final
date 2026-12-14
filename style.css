@@ -1,0 +1,140 @@
+@font-face {
+    font-family: "Tinos";
+    src: url("Tinos-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #F5F2EA;
+    color: black;
+    font-family: Tinos, sans-serif;
+}
+
+
+
+.home-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+
+
+.home-symbol {
+    display: block;
+    width: 90vw;
+    max-width: 850px;
+    height: auto;
+}
+
+
+.symbol-circle {
+    fill: none;
+    stroke: black;
+    stroke-width: 3;
+}
+
+
+
+.symbol-line {
+    stroke: black;
+    stroke-width: 4;
+    fill: none;
+    stroke-linecap: butt;
+}
+
+
+
+.clickable-line {
+    cursor: pointer;
+    transition: stroke-width 0.2s ease;
+}
+
+.clickable-line:hover {
+    stroke-width: 7;
+}
+
+
+
+.clickable-line:focus {
+    outline: none;
+}
+
+a:focus-visible .clickable-line {
+    stroke: #777;
+    stroke-width: 7;
+}
+
+
+
+@media screen and (max-width: 600px) {
+
+    .home-container {
+        padding: 25px;
+    }
+
+    .home-symbol {
+        max-width: 100%;
+    }
+
+}
+
+#audio-instruction {
+    position: absolute;
+    top: 85%;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    font-size: 14px;
+    margin: 0;
+}
+
+.audio-container img {
+    display: block;
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+    margin: 25px auto;
+}
+
+
+
+.audio-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 30px;
+    align-items: center;
+}
+
+
+
+.audio-container img {
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+    margin: 25px auto;
+}
+
+
+
+@media screen and (max-width: 600px) {
+
+    .audio-container {
+        grid-template-columns: 1fr;
+        margin: 20px auto;
+        padding: 20px;
+    }
+
+}
